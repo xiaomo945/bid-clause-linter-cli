@@ -1,0 +1,25 @@
+{
+  "name": "bid-clause-linter-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency open-source read-only linter checking bid documents against ★/▲ mandatory tender clauses offline (companion CLI to 标盾 BidGuard Local).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://biaodun.useaitools.cn/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/bid-clause-linter-cli.git"
+  },
+  "bin": {
+    "bid-clause-linter": "./bin/bid-clause-linter.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/linter.test.mjs"
+  },
+  "keywords": [
+    "bid-audit",
+    "tender-compliance",
+    "linter",
+    "cli",
+    "zero-upload"
+  ]
+}
