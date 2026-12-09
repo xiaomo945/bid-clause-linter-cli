@@ -1,12 +1,13 @@
-# bid-clause-linter-cli (标盾纯文本实质性条款预检开源 CLI · MIT)
+# bid-clause-linter-cli (Tender Mandatory Clause Pre-Flight Linter · MIT)
 
-> 零外部依赖、纯本地读取文本的招投标 `★` / `▲` / `废标` 强制条款响应度预检命令行工具，100% 离线运行于终端或 CI/CD 流水线。
+> Zero-dependency, 100% offline Node.js CLI for linting mandatory tender clauses (`★` / `▲` / disqualification keywords) against draft bid text in terminal or CI/CD pipelines. *(标盾纯文本实质性条款预检开源 CLI · MIT)*
 
-## 在线工具、Chrome 扩展与企业版直达（Live Store & Web Suite）
+## Live Chrome Extensions, Compliance Tools & Creator Kits
 
+- **Global Browser Compliance Suite (`useaitools.me`)**: [#23 EU PPWR Packaging & EPR Calculator](https://useaitools.me/tools/eu-ppwr-packaging-epr-calculator/) ([Pro `$19`](https://www.creem.io/product/prod_2LkSx9q8QS7YBafa070BkU)) · [#21 EAA WCAG 2.2 + 2027 US AI Chatbot Checker](https://useaitools.me/tools/eaa-wcag-accessibility-checker/) ([Patch `$49`](https://www.creem.io/product/prod_5MGIC4tr37F8UicjaXZNRg) · [B2B Tiers](https://custom.useaitools.net/pricing/#b2b-compliance)) · [#22 EU XRechnung 3.0 XML Validator](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/) ([Batch `$19`](https://www.creem.io/product/prod_2xOPgTvHQBB6O3Y2VA1qz))
+- **Chrome Web Store Extensions**: [#1 PodProfit & Resize Guard](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe) (Etsy margin & 300-DPI PNG resizer) · [#2 KDP Preflight & Bleed Auto-Fixer](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd) ([Web App](https://kdp.useaitools.net/))
+- **Gumroad Creator Kits (`$9–$19` · [All Kits](https://tryouraitools.com/kit/))**: [Agent Ops Vault `$19`](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Rules Pack `$9`](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Etsy+KDP Kit `$19`](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Kids Vault `$9`](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)
 - **国内企业暗标脱敏完整版（标盾 BidGuard Local · ¥299/年开数电发票）**：<https://biaodun.useaitools.cn/> · [对公采购中心](https://useaitools.cn/#corporate-procurement)
-- **Chrome Web Store 已过审双扩展**：[#1 PodProfit & Resize Guard](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)（Etsy 净利/300-DPI 缩放）· [#2 KDP Preflight & Bleed Auto-Fixer](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)（KDP PDF 修复 · [Web](https://kdp.useaitools.net/)）
-- **全球合规网页工具 & 数字资产包**：[#21 EAA WCAG 2.2 + 2027 US AI Chatbot 检测](https://useaitools.me/tools/eaa-wcag-accessibility-checker/)（[B2B `$49/$199`](https://custom.useaitools.net/pricing/#b2b-compliance)）· [#22 EU XRechnung 3.0 电子发票 XML 校验](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/) · [Gumroad 4 款 `$9–$19` 效率包](https://tryouraitools.com/kit/)（[Agent Ops Vault `$19`](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Rules Pack `$9`](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Etsy+KDP Kit `$19`](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Kids Vault `$9`](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)）
 
 ## 快速使用
 
