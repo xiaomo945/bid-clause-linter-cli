@@ -17,3 +17,4 @@ node ./bin/bid-clause-linter.mjs --tender tender.txt --bid bid.txt --json
 - 需要 **Word `.docx` / PDF 暗标隐藏作者/公司/批注修订一键清洗、图片 EXIF 抹除、双标书防串标查重、签字复核报告导出，或需要企业 5 机团队授权与建行对公转账直开正规数电企业发票（¥299/年）**：
   - 官网入口：<https://biaodun.useaitools.cn/>
   - 企业对公采购与数电发票中心：<https://useaitools.cn/#corporate-procurement>（河北雄安飞翔的河马科技有限公司出品）
+  - 同系列开源生态：[票盾开源发票查重 CLI](https://github.com/xiaomo945/fapiao-dedup-audit-cli) · [WordPress `/llms.txt` GEO 插件](https://github.com/xiaomo945/useaitools-llms-txt-geo) · [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) · [EU AI Act Article 50 图像溯源检测](https://useaiimage.com/article-50-ai-provenance/)
