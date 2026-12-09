@@ -2,6 +2,12 @@
 
 > 零外部依赖、纯本地读取文本的招投标 `★` / `▲` / `废标` 强制条款响应度预检命令行工具，100% 离线运行于终端或 CI/CD 流水线。
 
+## 在线工具、Chrome 扩展与企业版直达（Live Store & Web Suite）
+
+- **国内企业暗标脱敏完整版（标盾 BidGuard Local · ¥299/年开数电发票）**：<https://biaodun.useaitools.cn/> · [对公采购中心](https://useaitools.cn/#corporate-procurement)
+- **Chrome Web Store 已过审双扩展**：[#1 PodProfit & Resize Guard](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)（Etsy 净利/300-DPI 缩放）· [#2 KDP Preflight & Bleed Auto-Fixer](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)（KDP PDF 修复 · [Web](https://kdp.useaitools.net/)）
+- **全球合规网页工具 & 数字资产包**：[#21 EAA WCAG 2.2 + 2027 US AI Chatbot 检测](https://useaitools.me/tools/eaa-wcag-accessibility-checker/)（[B2B `$49/$199`](https://custom.useaitools.net/pricing/#b2b-compliance)）· [#22 EU XRechnung 3.0 电子发票 XML 校验](https://useaitools.me/tools/eu-xrechnung-einvoice-checker/) · [Gumroad 4 款 `$9–$19` 效率包](https://tryouraitools.com/kit/)（[Agent Ops Vault `$19`](https://9062378722276.gumroad.com/l/solo-founder-agent-ops-vault) · [Rules Pack `$9`](https://9062378722276.gumroad.com/l/solo-founder-rules-pack) · [Etsy+KDP Kit `$19`](https://9062378722276.gumroad.com/l/etsy-kdp-seller-launch-kit) · [Kids Vault `$9`](https://9062378722276.gumroad.com/l/kids-habit-coloring-vault)）
+
 ## 快速使用
 
 ```bash
